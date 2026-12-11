@@ -22,3 +22,4 @@ public class Singleton {
         return result;
     }
 }
+//testa att pusha
