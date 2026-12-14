@@ -1,11 +1,16 @@
-package lektion3;
+package lektion3.Singleton;
 
 public class Singleton {
-    private static volatile Singleton instance;
+    private static Singleton instance = new Singleton("Hej");
+    //private static volatile Singleton instance;
     private String data;
 
     private Singleton(String data) {
-        this.data = data;
+        this.data = "Hej";
+    }
+
+    public static Singleton getInstance() {
+        return instance;
     }
 
     public static Singleton getInstance(String data) {
